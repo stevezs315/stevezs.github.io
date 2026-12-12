@@ -2,6 +2,7 @@
 title: "RADA: Region-Aware Dual-encoder Auxiliary Learning for Barely-supervised Medical Image Segmentation"
 date: 2026-04-13 00:00:00 +0800
 selected: true
+selected_order: 1
 pub: "arxiv"
 pub_date: "2026"
 abstract: >-

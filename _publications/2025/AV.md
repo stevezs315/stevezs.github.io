@@ -2,6 +2,7 @@
 title: "Improve retinal artery/vein classification via channel coupling"
 date: 2025-12-09 00:00:00 +0800
 selected: true
+selected_order: 4
 pub: "Expert Systems With Applications"
 pub_last: ' <span class="badge badge-pill badge-publication badge-success">中科院一区Top, IF:7.5</span>'
 pub_date: "2025"

@@ -2,6 +2,7 @@
 title: "Multi-level Asymmetric Contrastive Learning for Medical Image Segmentation Pre-training"
 date: 2026-02-26 00:00:00 +0800
 selected: true
+selected_order: 2
 pub: "IEEE Journal of Biomedical and Health Informatics"
 pub_last: ' <span class="badge badge-pill badge-publication badge-success">中科院二区Top, IF:6.8</span>'
 pub_date: "2026"

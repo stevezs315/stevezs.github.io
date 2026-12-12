@@ -2,6 +2,7 @@
 title: "Novel extraction of discriminative fine-grained feature to improve retinal vessel segmentation"
 date: 2025-09-18 00:00:00 +0800
 selected: true
+selected_order: 5
 pub: "Image and Vision Computing"
 pub_date: "2025"
 abstract: >-

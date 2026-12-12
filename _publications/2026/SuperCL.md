@@ -2,6 +2,7 @@
 title: "SuperCL: Superpixel Guided Contrastive Learning for Medical Image Segmentation Pre-training"
 date: 2026-02-03 00:00:00 +0800
 selected: true
+selected_order: 3
 pub: "IEEE Transactions on Image Processing"
 pub_last: ' <span class="badge badge-pill badge-publication badge-success">中科院一区Top, IF:13.7</span>'
 pub_date: "2026"
