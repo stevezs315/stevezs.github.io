@@ -4,7 +4,7 @@ date: 2026-10-01 00:00:00 +0800
 selected: true
 selected_order: 9
 pub: "Medical Image Computing and Computer Assisted Intervention (MICCAI)"
-pub_last: ' <span class="badge badge-pill badge-publication badge-success">MICCAI</span>'
+pub_last: ' <span class="badge badge-pill badge-publication badge-success">CCF-B</span>'
 pub_date: "2026"
 abstract: >-
   We propose UniVessel, a unified framework that synthesizes modality-specific vessel masks and bifurcation labels via vascular dynamics simulations and generates realistic target-modality fundus images by disentangling structure and appearance via phase maps for zero-shot multi-task analysis.

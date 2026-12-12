@@ -7,6 +7,7 @@ pub: "Journal of Biophotonics"
 pub_date: "2021"
 abstract: >-
   We conduct a comparative study of four deep neural network architectures using an unsupervised Noise2Noise (N2N) strategy for speckle noise reduction in optical coherence tomography (OCT) images, demonstrating denoising performance comparable to supervised models while preserving fine retinal layer structures.
+cover: /assets/images/covers/JBP_Noise2Noise_cover.png
 authors:
   - Bin Qiu
   - Shuang Zeng
