@@ -18,6 +18,34 @@
 #   year: 2025
 #   url: "https://arxiv.org/abs/2507.05838"
 #   index: 19
+- authors: "JiaKui Hu, Yuzhe Zhao, Hangzhou He, Kaiwen Li, Zhengjian Yao, <strong>Shuang Zeng</strong>, et al."
+  title: "PanoReward: Adaptive Multi-Criteria Reward Modeling for Panoramic Image Generation"
+  venue: "<strong>International Conference on Learning Representations (ICLR)</strong> (accepted)"
+  year: 2027
+  url: "https://openreview.net/forum?id=8INk8tEqYf"
+  index: 25
+
+- authors: "Lei Zhu, Xinliang Zhang, Hangzhou He, Yuanwei Li, <strong>Shuang Zeng</strong>, Yanye Lu"
+  title: "Tracing Inherent Spatial Cues: Constructing Pixel-Grounded MLLMs without Training"
+  venue: "<strong>Engineering</strong>"
+  year: 2026
+  url: "https://doi.org/10.1016/j.eng.2026.11.009"
+  index: 24
+
+- authors: "Xinliang Zhang, Yusong Ge, Hangzhou He, Yuanwei Li, <strong>Shuang Zeng</strong>, et al."
+  title: "Scribble-Supervised Semantic Segmentation for Multi-sequence Magnetic Resonance Images"
+  venue: "<strong>IEEE Journal of Biomedical and Health Informatics</strong>"
+  year: 2026
+  url: "https://doi.org/10.1109/JBHI.2026.3738410"
+  index: 23
+
+- authors: "Kaiwen Li, Hangzhou He, Jiakui Hu, Zhengjian Yao, <strong>Shuang Zeng</strong>, et al."
+  title: "Cross-Domain Controllable Generation Enables Zero-Shot Fundus Image Analysis"
+  venue: "<strong>International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)</strong>"
+  year: 2026
+  url: "https://doi.org/10.1007/978-3-032-38072-2_11"
+  index: 22
+
 - authors: "曾爽，卢闫晔"
   title: "一种基于多层级非对称对比学习的医学图像分割方法"
   venue: "<strong>发明专利</strong>"

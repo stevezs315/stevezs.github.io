@@ -1,3 +1,28 @@
+- date: "2026-12-17"
+  index: 16
+  content: >-
+    Our paper <a href="https://openreview.net/forum?id=8INk8tEqYf"><i>PanoReward: Adaptive Multi-Criteria Reward Modeling for Panoramic Image Generation</i></a> was accepted at <strong>ICLR 2027</strong>.
+
+- date: "2026-11-30"
+  index: 15
+  content: >-
+    <strong>Engineering</strong> published our paper on <a href="https://doi.org/10.1016/j.eng.2026.11.009">iTrace</a>, which links phrases to image pixels without additional training.
+
+- date: "2026-09-29"
+  index: 14
+  content: >-
+    Our paper on <a href="https://doi.org/10.1109/JBHI.2026.3738410">scribble-supervised segmentation of multi-sequence MRI</a> is now available in <strong>IEEE JBHI</strong>.
+
+- date: "2026-09-26"
+  index: 13
+  content: >-
+    Our paper on <a href="https://doi.org/10.1007/978-3-032-38072-2_11">UniVessel</a> for zero-shot fundus image analysis appeared in the <strong>MICCAI 2026</strong> proceedings.
+
+- date: "2026-06-22"
+  index: 12
+  content: >-
+    <strong>IEEE TPAMI</strong> published our paper on <a href="https://doi.org/10.1109/TPAMI.2026.3706097">Pref-Restore</a> for blind face restoration.
+
 - date: "2026-05-22"
   index: 11
   content: "I win the <strong>Grand Prize</strong> in the <strong>'AI+' Special Track of the 34th 'Challenge Cup' Extracurricular Academic and Technological Works Competition, Peking University</strong>."
